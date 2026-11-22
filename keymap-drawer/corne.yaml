@@ -230,9 +230,9 @@ layers:
   - $$mdi:backspace-reverse-outline$$
   - {t: ▽, type: trans}
   - {t: '$$mdi:caps-lock$$', h: '$$mdi:microsoft-windows$$'}
-  - {t: 'Alt+$$mdi:arrow-left-thin$$', h: Alt}
-  - {t: Alt+⇥, h: Ctrl}
-  - {t: '⇧+$$mdi:arrow-right-thin$$', h: '$$mdi:apple-keyboard-shift$$'}
+  - {t: 'Alt+$$mdi:arrow-left-thin$$', h: (LALT)}
+  - {t: Alt+⇥, h: (LCTRL)}
+  - {t: '⇧+$$mdi:arrow-right-thin$$', h: (LSHFT)}
   - $$mdi:apple-keyboard-shift$$
   - {t: ▽, type: trans}
   - $$mdi:arrow-left-thin$$
@@ -351,3 +351,5 @@ combos:
   k: $$mdi:backspace-outline$$
 - p: [22, 23]
   k: ↵
+- p: [3, 4]
+  k: {t: Mouse, h: toggle}
