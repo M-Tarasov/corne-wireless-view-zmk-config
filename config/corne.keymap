@@ -164,7 +164,7 @@
 
         cmb_esc {
             bindings = <&kp ESC>;
-            key-positions = <0 1>;
+            key-positions = <3 4>;
             slow-release;
         };
 
@@ -182,7 +182,7 @@
 
         mouse {
             bindings = <&tog 1>;
-            key-positions = <3 4>;
+            key-positions = <27 28>;
         };
     };
 
