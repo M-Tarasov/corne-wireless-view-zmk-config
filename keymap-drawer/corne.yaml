@@ -39,7 +39,7 @@ layers:
   - +
   - {t: Win, h: '$$mdi:microsoft-windows$$'}
   - {t: '$$mdi:keyboard-space$$', h: Num}
-  - {t: Mouse, h: Nav}
+  - {t: '$$mdi:keyboard-space$$', h: Nav}
   - {t: ↵, h: Raise DE}
   - {t: '$$mdi:keyboard-space$$', h: Raise DE}
   - $$mdi:backspace-outline$$
